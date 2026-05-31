@@ -10,7 +10,7 @@
 ## 👨‍💻 About Me
 
 - 🔭 I'm currently working on **Full Stack Web Projects**
-- 🌱 I'm learning **React.js, No and Spring Boot**
+- 🌱 I'm learning **React.js, Node.js, and Spring Boot**
 - 💬 Ask me about **Java, HTML, CSS, JavaScript, SQL**
 - 📍 Based in **Pune, Maharashtra, India**
 - ⚡ Fun fact: I love building real-world clones to sharpen my skills!
@@ -25,10 +25,12 @@
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
-![Java](...)
+**Backend**
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)
 ![Thymeleaf](https://img.shields.io/badge/Thymeleaf-005F0F?style=for-the-badge&logo=thymeleaf&logoColor=white)
-![MySQL](...)
+![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
 
 **Tools**
 
