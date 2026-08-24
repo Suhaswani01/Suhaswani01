@@ -10,7 +10,7 @@
 ## 👨‍💻 About Me
 
 - 🔭 I'm currently working on **Full Stack Web Projects**
-- 🌱 I'm learning **React.js, Node.js, and Spring Boot**
+- 🌱 I'm learning **ai,docker, microservices and Spring Boot**
 - 💬 Ask me about **Java, HTML, CSS, JavaScript, SQL**
 - 📍 Based in **Pune, Maharashtra, India**
 - ⚡ Fun fact: I love building real-world clones to sharpen my skills!
